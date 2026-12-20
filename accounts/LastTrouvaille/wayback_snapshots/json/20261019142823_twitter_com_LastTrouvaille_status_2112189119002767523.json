@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112189114363920386"
+      ]
+    },
+    "author_id": "1691242509815754754",
+    "conversation_id": "2112189119002767523",
+    "created_at": "2026-10-19T14:28:23.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T15:28:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112189119002767523"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/TZAMHoklAx",
+          "end": 163,
+          "expanded_url": "https://x.com/LastTrouvaille/status/2112189119002767523/photo/1",
+          "media_key": "3_2112189114363920386",
+          "start": 140,
+          "url": "https://t.co/TZAMHoklAx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112189119002767523",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112189114363920386"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "最近运气好差...\n而且未来至少一个月都要特别特别忙了\n学业压力也好大，完全不知道怎么办才好\n渐渐的都有点孤注一掷了\n但是又不敢歇口气\n怕赶不上别人，也怕被别人赶上\n其实好累啊..\n不过自己做的选择，还是要承担可能的结果\n话虽如此，果然还是\n如果有个肩膀可以稍微靠一靠就好了.. https://t.co/TZAMHoklAx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 266,
+        "media_key": "3_2112189114363920386",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVAAzwQbwAIgJrL.jpg",
+        "width": 264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112189114363920386"
+          ]
+        },
+        "author_id": "1691242509815754754",
+        "conversation_id": "2112189119002767523",
+        "created_at": "2026-10-19T14:28:23.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:28:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112189119002767523"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TZAMHoklAx",
+              "end": 163,
+              "expanded_url": "https://x.com/LastTrouvaille/status/2112189119002767523/photo/1",
+              "media_key": "3_2112189114363920386",
+              "start": 140,
+              "url": "https://t.co/TZAMHoklAx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112189119002767523",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112189114363920386"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最近运气好差...\n而且未来至少一个月都要特别特别忙了\n学业压力也好大，完全不知道怎么办才好\n渐渐的都有点孤注一掷了\n但是又不敢歇口气\n怕赶不上别人，也怕被别人赶上\n其实好累啊..\n不过自己做的选择，还是要承担可能的结果\n话虽如此，果然还是\n如果有个肩膀可以稍微靠一靠就好了.. https://t.co/TZAMHoklAx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天的话不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n谢谢您看到这里🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2112189119002767523",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5113,
+          "following_count": 2828,
+          "like_count": 57599,
+          "listed_count": 12,
+          "media_count": 1118,
+          "tweet_count": 9941
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

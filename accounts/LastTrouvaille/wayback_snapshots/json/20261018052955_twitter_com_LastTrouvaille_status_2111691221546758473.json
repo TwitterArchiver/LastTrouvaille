@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2111676106441155050",
+    "created_at": "2026-10-18T05:29:55.000Z",
+    "display_text_range": [
+      12,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T06:29:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111691221546758473"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1530170745816354819",
+          "start": 0,
+          "username": "YuYan_Boom"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111691221546758473",
+    "in_reply_to_user_id": "1530170745816354819",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111676106441155050",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuYan_Boom 申请吃一吃( ´ρ`)"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2111676097184309248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4uOOVaoAACdyP.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2111676096957788160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4uONfaMAAK8e4.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111676096974577664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4uONjaYAAheJm.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2111676106441155050",
+        "created_at": "2026-10-18T05:29:55.000Z",
+        "display_text_range": [
+          12,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T06:29:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111691221546758473"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1530170745816354819",
+              "start": 0,
+              "username": "YuYan_Boom"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111691221546758473",
+        "in_reply_to_user_id": "1530170745816354819",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111676106441155050",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuYan_Boom 申请吃一吃( ´ρ`)"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111676097184309248",
+            "3_2111676096957788160",
+            "3_2111676096974577664"
+          ]
+        },
+        "author_id": "1530170745816354819",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111676106441155050",
+        "created_at": "2026-10-18T04:29:51.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T05:29:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111676106441155050"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/52tYqrZ2VZ",
+              "end": 27,
+              "expanded_url": "https://x.com/YuYan_Boom/status/2111676106441155050/photo/1",
+              "media_key": "3_2111676097184309248",
+              "start": 4,
+              "url": "https://t.co/52tYqrZ2VZ"
+            },
+            {
+              "display_url": "pic.x.com/52tYqrZ2VZ",
+              "end": 27,
+              "expanded_url": "https://x.com/YuYan_Boom/status/2111676106441155050/photo/1",
+              "media_key": "3_2111676096957788160",
+              "start": 4,
+              "url": "https://t.co/52tYqrZ2VZ"
+            },
+            {
+              "display_url": "pic.x.com/52tYqrZ2VZ",
+              "end": 27,
+              "expanded_url": "https://x.com/YuYan_Boom/status/2111676106441155050/photo/1",
+              "media_key": "3_2111676096974577664",
+              "start": 4,
+              "url": "https://t.co/52tYqrZ2VZ"
+            },
+            {
+              "display_url": "x.com/yuyan_boom/sta…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/yuyan_boom/status/2111675805244023280",
+              "start": 28,
+              "url": "https://t.co/QXhVM8HR8R"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111676106441155050",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111676097184309248"
+          },
+          {
+            "media_key": "3_2111676096957788160"
+          },
+          {
+            "media_key": "3_2111676096974577664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 435,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111675805244023280",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "加一加 https://t.co/52tYqrZ2VZ https://t.co/QXhVM8HR8R"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天的话不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n谢谢您看到这里🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2111691221546758473",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5115,
+          "following_count": 2827,
+          "like_count": 57579,
+          "listed_count": 12,
+          "media_count": 1118,
+          "tweet_count": 9941
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-27T12:55:22.000Z",
+        "description": "我不喜欢所有争端，对立。所以谢谢，让我在自己的小世界里自high就好了 需要交流直接推文，私信基本不回 另自用的达蒙vpn：https://t.co/091PdhCBWu 挺好用的，需要的话可以试试",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "tw03.damoplane1.com/#/register?cod…",
+                "end": 85,
+                "expanded_url": "https://tw03.damoplane1.com/#/register?code=Ff1h5YaM",
+                "start": 62,
+                "url": "https://t.co/091PdhCBWu"
+              }
+            ]
+          }
+        },
+        "id": "1530170745816354819",
+        "is_identity_verified": false,
+        "location": "Anaheim, CA",
+        "most_recent_tweet_id": "2111689748431675530",
+        "name": "羽砚🐾（睡不醒版",
+        "pinned_tweet_id": "2067749952902824379",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1530170745816354819/1771590668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024824090364887040/m9z-AiYC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18343,
+          "following_count": 1366,
+          "like_count": 101926,
+          "listed_count": 49,
+          "media_count": 6884,
+          "tweet_count": 100910
+        },
+        "url": "",
+        "username": "YuYan_Boom",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2125851179372757094",
+    "created_at": "2026-11-26T08:37:51.000Z",
+    "display_text_range": [
+      17,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T09:37:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125871643000250451"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2012854665596297216",
+          "start": 0,
+          "username": "oyrmd1k9OW76294"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125871643000250451",
+    "in_reply_to_user_id": "2012854665596297216",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125851179372757094",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@oyrmd1k9OW76294 詐欺っぽく見えるね…ブロックしたほうがいいかも👀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125851169813827585",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCKYC4aEAEeSJ-.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2520,
+        "media_key": "3_2125851174624792576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYCKYUzbkAAwdQk.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2125851179372757094",
+        "created_at": "2026-11-26T08:37:51.000Z",
+        "display_text_range": [
+          17,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:37:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125871643000250451"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2012854665596297216",
+              "start": 0,
+              "username": "oyrmd1k9OW76294"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125871643000250451",
+        "in_reply_to_user_id": "2012854665596297216",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125851179372757094",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@oyrmd1k9OW76294 詐欺っぽく見えるね…ブロックしたほうがいいかも👀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125851169813827585",
+            "3_2125851174624792576"
+          ]
+        },
+        "author_id": "2012854665596297216",
+        "conversation_id": "2125851179372757094",
+        "created_at": "2026-11-26T07:16:32.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T08:16:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125851179372757094"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GVfP1JYlLO",
+              "end": 65,
+              "expanded_url": "https://x.com/oyrmd1k9OW76294/status/2125851179372757094/photo/1",
+              "media_key": "3_2125851169813827585",
+              "start": 42,
+              "url": "https://t.co/GVfP1JYlLO"
+            },
+            {
+              "display_url": "pic.x.com/GVfP1JYlLO",
+              "end": 65,
+              "expanded_url": "https://x.com/oyrmd1k9OW76294/status/2125851179372757094/photo/2",
+              "media_key": "3_2125851174624792576",
+              "start": 42,
+              "url": "https://t.co/GVfP1JYlLO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125851179372757094",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125851169813827585"
+          },
+          {
+            "media_key": "3_2125851174624792576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 369,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "こんにちは。\nいきなりDMで送られてきたんですけど\nこれ何だかわかる人いますか？？ https://t.co/GVfP1JYlLO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n看到这里真的很感谢！🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2125871643000250451",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5257,
+          "following_count": 2707,
+          "like_count": 58991,
+          "listed_count": 13,
+          "media_count": 1132,
+          "tweet_count": 10053
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-18T11:48:57.000Z",
+        "description": "初めまして！よろしくお願いします！\nアオのハコ▶千夏先輩  推しの子▶星野アイ\n黄泉のツガイ▶アサ",
+        "id": "2012854665596297216",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125869886501220600",
+        "name": "かず",
+        "pinned_tweet_id": "2115193873307959438",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012854665596297216/1791800289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012854847003926529/Reijftxb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 507,
+          "following_count": 360,
+          "like_count": 24113,
+          "listed_count": 1,
+          "media_count": 395,
+          "tweet_count": 2021
+        },
+        "url": "",
+        "username": "oyrmd1k9OW76294",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

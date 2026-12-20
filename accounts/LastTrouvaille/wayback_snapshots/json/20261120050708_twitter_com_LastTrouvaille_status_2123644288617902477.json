@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123644272599822336",
+        "3_2123644282284433408"
+      ]
+    },
+    "author_id": "1691242509815754754",
+    "conversation_id": "2123644288617902477",
+    "created_at": "2026-11-20T05:07:08.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T06:07:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123644288617902477"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/KCPi3aico8",
+          "end": 116,
+          "expanded_url": "https://x.com/LastTrouvaille/status/2123644288617902477/photo/1",
+          "media_key": "3_2123644272599822336",
+          "start": 93,
+          "url": "https://t.co/KCPi3aico8"
+        },
+        {
+          "display_url": "pic.x.com/KCPi3aico8",
+          "end": 116,
+          "expanded_url": "https://x.com/LastTrouvaille/status/2123644288617902477/photo/2",
+          "media_key": "3_2123644282284433408",
+          "start": 93,
+          "url": "https://t.co/KCPi3aico8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123644288617902477",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123644272599822336"
+      },
+      {
+        "media_key": "3_2123644282284433408"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "冬天的一个好处就在于\n可以大摇大摆的在宿舍穿厚黑✓\n笨蛋舍友问起来就说我这是防寒裤（）\n其实真要这样好像也可以穿出去（？）\n但是...不行不行不行\n果然还是有点太大胆了吧...👉🏻👈🏻 https://t.co/KCPi3aico8"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1937,
+        "media_key": "3_2123644272599822336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXizNuGa8AAmBlw.jpg",
+        "width": 1344
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2123644282284433408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXizOSLaYAABzZo.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123644272599822336",
+            "3_2123644282284433408"
+          ]
+        },
+        "author_id": "1691242509815754754",
+        "conversation_id": "2123644288617902477",
+        "created_at": "2026-11-20T05:07:08.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T06:07:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123644288617902477"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KCPi3aico8",
+              "end": 116,
+              "expanded_url": "https://x.com/LastTrouvaille/status/2123644288617902477/photo/1",
+              "media_key": "3_2123644272599822336",
+              "start": 93,
+              "url": "https://t.co/KCPi3aico8"
+            },
+            {
+              "display_url": "pic.x.com/KCPi3aico8",
+              "end": 116,
+              "expanded_url": "https://x.com/LastTrouvaille/status/2123644288617902477/photo/2",
+              "media_key": "3_2123644282284433408",
+              "start": 93,
+              "url": "https://t.co/KCPi3aico8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123644288617902477",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123644272599822336"
+          },
+          {
+            "media_key": "3_2123644282284433408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "冬天的一个好处就在于\n可以大摇大摆的在宿舍穿厚黑✓\n笨蛋舍友问起来就说我这是防寒裤（）\n其实真要这样好像也可以穿出去（？）\n但是...不行不行不行\n果然还是有点太大胆了吧...👉🏻👈🏻 https://t.co/KCPi3aico8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天的话不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n谢谢您看到这里🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2123644288617902477",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5120,
+          "following_count": 2743,
+          "like_count": 58582,
+          "listed_count": 12,
+          "media_count": 1130,
+          "tweet_count": 10018
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

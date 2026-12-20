@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2111317737045975078",
+    "created_at": "2026-10-17T06:35:01.000Z",
+    "display_text_range": [
+      13,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T07:35:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111345216770941001"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1817530367521517568",
+          "start": 0,
+          "username": "HuaFan48703"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111345216770941001",
+    "in_reply_to_user_id": "1817530367521517568",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111340874172924379",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HuaFan48703 ✓"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2111317737045975078",
+        "created_at": "2026-10-17T06:35:01.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T07:35:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111345216770941001"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1817530367521517568",
+              "start": 0,
+              "username": "HuaFan48703"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111345216770941001",
+        "in_reply_to_user_id": "1817530367521517568",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111340874172924379",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HuaFan48703 ✓"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1817530367521517568",
+        "conversation_id": "2111317737045975078",
+        "created_at": "2026-10-17T06:17:45.000Z",
+        "display_text_range": [
+          16,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T07:17:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111340874172924379"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1691242509815754754",
+              "start": 0,
+              "username": "LastTrouvaille"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111340874172924379",
+        "in_reply_to_user_id": "1691242509815754754",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111317737045975078",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LastTrouvaille 莫非这是袁记云饺…？(ˆつ⩊⊂ˆ)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天的话不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n谢谢您看到这里🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2111345216770941001",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5115,
+          "following_count": 2829,
+          "like_count": 57560,
+          "listed_count": 12,
+          "media_count": 1118,
+          "tweet_count": 9940
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-28T11:59:57.000Z",
+        "description": "不是女生！不是男娘！就是普通的男生！\n(ˆつ⩊⊂ˆ)是足控但不是气味控，所以会拍一些自己感兴趣的…有想说的话可以私信或者评论，欢迎交流～\n不收费，不差这点钱。唯一的🚪就是不要涉猎贡圈，上贡博取关注的是精神病，吃贡品的是全家没气的死人，被我屏蔽大概率是两者其一或者都沾。\n感谢你的喜欢和不喜欢～",
+        "id": "1817530367521517568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111341855757533627",
+        "name": "奶油霜",
+        "pinned_tweet_id": "2100209107072397719",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1817530367521517568/1788953032",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110605437762416640/eS9joHzN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 157,
+          "following_count": 643,
+          "like_count": 2944,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 939
+        },
+        "url": "",
+        "username": "HuaFan48703",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

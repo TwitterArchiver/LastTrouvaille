@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2117608837662580975",
+    "created_at": "2026-11-05T07:54:02.000Z",
+    "display_text_range": [
+      13,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T08:54:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118250471161000277"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2095140136342425600",
+          "start": 0,
+          "username": "YuuteEngles"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118250471161000277",
+    "in_reply_to_user_id": "2095140136342425600",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118234997832245510",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuuteEngles 那时候很流行一起听歌2333\n现在就各种意义上的没有啦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2344,
+        "media_key": "3_2118234947358269440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWV7djQboAAKDnh.jpg",
+        "width": 1080
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2118234968015138816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWV7ewNacAAgPvi.jpg",
+        "width": 1887
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2117608837662580975",
+        "created_at": "2026-11-05T07:54:02.000Z",
+        "display_text_range": [
+          13,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T08:54:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118250471161000277"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2095140136342425600",
+              "start": 0,
+              "username": "YuuteEngles"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118250471161000277",
+        "in_reply_to_user_id": "2095140136342425600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118234997832245510",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuuteEngles 那时候很流行一起听歌2333\n现在就各种意义上的没有啦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118234947358269440",
+            "3_2118234968015138816"
+          ]
+        },
+        "author_id": "2095140136342425600",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117608837662580975",
+        "created_at": "2026-11-05T06:52:33.000Z",
+        "display_text_range": [
+          16,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T07:52:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118234997832245510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1691242509815754754",
+              "start": 0,
+              "username": "LastTrouvaille"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9ms9o3kqxG",
+              "end": 95,
+              "expanded_url": "https://x.com/YuuteEngles/status/2118234997832245510/photo/1",
+              "media_key": "3_2118234947358269440",
+              "start": 72,
+              "url": "https://t.co/9ms9o3kqxG"
+            },
+            {
+              "display_url": "pic.x.com/9ms9o3kqxG",
+              "end": 95,
+              "expanded_url": "https://x.com/YuuteEngles/status/2118234997832245510/photo/1",
+              "media_key": "3_2118234968015138816",
+              "start": 72,
+              "url": "https://t.co/9ms9o3kqxG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118234997832245510",
+        "in_reply_to_user_id": "1691242509815754754",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118234947358269440"
+          },
+          {
+            "media_key": "3_2118234968015138816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117608837662580975",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LastTrouvaille 现在看这个徽章就很难过了呢，我还保留了听音乐的爱好，不过那个带我一起听音乐，培养我音乐爱好的人永远不会再出现了 https://t.co/9ms9o3kqxG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天的话不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n谢谢您看到这里🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2118250471161000277",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5102,
+          "following_count": 2805,
+          "like_count": 57942,
+          "listed_count": 12,
+          "media_count": 1124,
+          "tweet_count": 9960
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-02T13:22:31.000Z",
+        "description": "郁迭，很不高兴为您服务w\n是一个懒懒的夜猫紫\n喜欢一切可爱的东西，和毛茸茸\n喜欢认识可爱的有意思的人和贴贴\n捉到窝了可以骚扰啦",
+        "id": "2095140136342425600",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118248102440178040",
+        "name": "雨宫鈴~",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2095140136342425600/1790863502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095140531974311936/j5-vqebK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 166,
+          "like_count": 614,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 189
+        },
+        "url": "",
+        "username": "YuuteEngles",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

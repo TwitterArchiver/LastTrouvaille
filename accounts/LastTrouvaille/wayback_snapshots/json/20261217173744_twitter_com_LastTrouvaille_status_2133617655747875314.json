@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2133617655747875314",
+    "created_at": "2026-12-17T17:37:44.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T18:37:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133617655747875314"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2133617655747875314",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "“怎么还不睡呀”\n“我想你”\n“嗯？”\n“我想你了”\n“......”\n“我说我好想你”\n“我听到了哦，只是..想听你再多说想我”\n“嘿嘿...好想你好想你好想你...那你嘞？”\n“我爱你”\n（//////）“好啦好啦，睡觉！”\n“好哦，一起睡吧”\n（//////）“嗯..嗯呢”"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2133617655747875314",
+        "created_at": "2026-12-17T17:37:44.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T18:37:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133617655747875314"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2133617655747875314",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "“怎么还不睡呀”\n“我想你”\n“嗯？”\n“我想你了”\n“......”\n“我说我好想你”\n“我听到了哦，只是..想听你再多说想我”\n“嘿嘿...好想你好想你好想你...那你嘞？”\n“我爱你”\n（//////）“好啦好啦，睡觉！”\n“好哦，一起睡吧”\n（//////）“嗯..嗯呢”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T‖日常垢",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "光芒乘着风，如果可以到达，就将飞向你的明天",
+        "most_recent_tweet_id": "2133617655747875314",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5269,
+          "following_count": 1431,
+          "like_count": 59101,
+          "listed_count": 13,
+          "media_count": 1142,
+          "tweet_count": 10079
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

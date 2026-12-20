@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2125399688233005172",
+    "created_at": "2026-11-25T04:21:16.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T05:21:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125444683346383039"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "4230155178",
+          "start": 0,
+          "username": "xueyc19"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125444683346383039",
+    "in_reply_to_user_id": "4230155178",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125399688233005172",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xueyc19 生日快乐~"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4036,
+        "media_key": "3_2125399677277528064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX7vvuHbYAAhdUz.jpg",
+        "width": 1942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2125399688233005172",
+        "created_at": "2026-11-25T04:21:16.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:21:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125444683346383039"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "4230155178",
+              "start": 0,
+              "username": "xueyc19"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125444683346383039",
+        "in_reply_to_user_id": "4230155178",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125399688233005172",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xueyc19 生日快乐~"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125399677277528064"
+          ]
+        },
+        "author_id": "4230155178",
+        "conversation_id": "2125399688233005172",
+        "created_at": "2026-11-25T01:22:28.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:21:47.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125399515033485379",
+          "2125399688233005172"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/trO64NzEMm",
+              "end": 46,
+              "expanded_url": "https://x.com/xueyc19/status/2125399688233005172/photo/1",
+              "media_key": "3_2125399677277528064",
+              "start": 23,
+              "url": "https://t.co/trO64NzEMm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125399688233005172",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2125399677277528064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1105,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "happy birthday to me 🍰 https://t.co/trO64NzEMm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n看到这里真的很感谢！🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2125444683346383039",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5262,
+          "following_count": 2717,
+          "like_count": 58950,
+          "listed_count": 13,
+          "media_count": 1131,
+          "tweet_count": 10051
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-11-14T03:18:17.000Z",
+        "description": "Welcome to my world よろしく / 原绘绘 / ISFJ /一个过气不有趣的推主 / 我永远爱Pusheen cat！/LOVELIVE厨🌈/魔法小绘 /东方厨/恋爱小行星",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nvidia.com",
+                "end": 23,
+                "expanded_url": "http://nvidia.com",
+                "start": 0,
+                "url": "https://t.co/vTyp1NjbKi"
+              }
+            ]
+          }
+        },
+        "id": "4230155178",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2125438593145680286",
+        "name": "樱雪沫🌂🌧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4230155178/1749545185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121603430422884352/ZmWGkAZ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3078,
+          "following_count": 1440,
+          "like_count": 147920,
+          "listed_count": 15,
+          "media_count": 2729,
+          "tweet_count": 20714
+        },
+        "url": "https://t.co/vTyp1NjbKi",
+        "username": "xueyc19",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

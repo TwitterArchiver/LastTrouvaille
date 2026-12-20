@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2123644288617902477",
+    "created_at": "2026-11-21T05:37:11.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T06:37:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124014237496520942"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1711301624726208512",
+          "start": 0,
+          "username": "sharkhopeuhappy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124014237496520942",
+    "in_reply_to_user_id": "1711301624726208512",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124012109734576405",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sharkhopeuhappy 是真的（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2123644288617902477",
+        "created_at": "2026-11-21T05:37:11.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:37:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124014237496520942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1711301624726208512",
+              "start": 0,
+              "username": "sharkhopeuhappy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124014237496520942",
+        "in_reply_to_user_id": "1711301624726208512",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124012109734576405",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sharkhopeuhappy 是真的（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1711301624726208512",
+        "conversation_id": "2123644288617902477",
+        "created_at": "2026-11-21T05:28:43.000Z",
+        "display_text_range": [
+          16,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:28:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124012109734576405"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1691242509815754754",
+              "start": 0,
+              "username": "LastTrouvaille"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124012109734576405",
+        "in_reply_to_user_id": "1691242509815754754",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123644288617902477",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LastTrouvaille 挺有些人说厚丝袜比秋裤还暖和，真的假的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n看到这里真的很感谢！🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2124014237496520942",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5249,
+          "following_count": 2751,
+          "like_count": 58702,
+          "listed_count": 13,
+          "media_count": 1131,
+          "tweet_count": 10046
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-09T08:44:44.000Z",
+        "description": "♂ | welcome friend | 找个没人认识的地方发日常| 会分享游戏&动画 | 守望先锋大师 宝可梦冠军咸鱼段位 | 希望你每天开心｜备用身体未启用@sharkwithhappy | 欢迎加steam好友战网好友一起玩游戏 | 想互fo可以私信",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 80,
+                "username": "sharkwithhappy"
+              }
+            ]
+          }
+        },
+        "id": "1711301624726208512",
+        "is_identity_verified": false,
+        "location": "斯卡里茨",
+        "most_recent_tweet_id": "2124013517997297873",
+        "name": "shark🦈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1711301624726208512/1698046137",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123306322376753153/gpioL0bm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 633,
+          "following_count": 651,
+          "like_count": 31827,
+          "listed_count": 0,
+          "media_count": 1761,
+          "tweet_count": 17552
+        },
+        "url": "",
+        "username": "sharkhopeuhappy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2123644288617902477",
+    "created_at": "2026-11-20T15:58:45.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T16:58:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123808274764197932"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1711285815408820224",
+          "start": 0,
+          "username": "ZincSunrise"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123808274764197932",
+    "in_reply_to_user_id": "1711285815408820224",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123758042315686121",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZincSunrise （嘘）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2123644288617902477",
+        "created_at": "2026-11-20T15:58:45.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T16:58:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123808274764197932"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1711285815408820224",
+              "start": 0,
+              "username": "ZincSunrise"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123808274764197932",
+        "in_reply_to_user_id": "1711285815408820224",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123758042315686121",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZincSunrise （嘘）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1711285815408820224",
+        "conversation_id": "2123644288617902477",
+        "created_at": "2026-11-20T12:39:09.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T13:39:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123758042315686121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1691242509815754754",
+              "start": 0,
+              "username": "LastTrouvaille"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123758042315686121",
+        "in_reply_to_user_id": "1691242509815754754",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 53,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123644288617902477",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LastTrouvaille 偷偷的～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n看到这里真的很感谢！🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2123808274764197932",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5184,
+          "following_count": 2741,
+          "like_count": 58662,
+          "listed_count": 12,
+          "media_count": 1131,
+          "tweet_count": 10036
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-09T07:42:59.000Z",
+        "description": "let's make it count~\n让我们珍惜每一天 ヽ( ^ω^ ゞ )",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/ZincSunrise",
+                "end": 23,
+                "expanded_url": "https://github.com/ZincSunrise",
+                "start": 0,
+                "url": "https://t.co/dbeFEegfCv"
+              }
+            ]
+          }
+        },
+        "id": "1711285815408820224",
+        "is_identity_verified": false,
+        "location": "魔fa♂森林",
+        "most_recent_tweet_id": "2123804635605737876",
+        "name": "初锌",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1711285815408820224/1740605277",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1956032024164360194/bSGV86lh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8475,
+          "following_count": 692,
+          "like_count": 4827,
+          "listed_count": 32,
+          "media_count": 250,
+          "tweet_count": 3490
+        },
+        "url": "https://t.co/dbeFEegfCv",
+        "username": "ZincSunrise",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2131349376664772896",
+    "created_at": "2026-12-12T14:25:18.000Z",
+    "display_text_range": [
+      12,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T15:25:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131757287488541007"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1720792484589297664",
+          "start": 0,
+          "username": "kitty06118"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131757287488541007",
+    "in_reply_to_user_id": "1720792484589297664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131735737746047169",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kitty06118 这家店我线下吃过，那天懒得出门了w"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2131349376664772896",
+        "created_at": "2026-12-12T14:25:18.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T15:25:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131757287488541007"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1720792484589297664",
+              "start": 0,
+              "username": "kitty06118"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131757287488541007",
+        "in_reply_to_user_id": "1720792484589297664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131735737746047169",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kitty06118 这家店我线下吃过，那天懒得出门了w"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1720792484589297664",
+        "conversation_id": "2131349376664772896",
+        "created_at": "2026-12-12T12:59:40.000Z",
+        "display_text_range": [
+          16,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T13:59:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131735737746047169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1691242509815754754",
+              "start": 0,
+              "username": "LastTrouvaille"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131735737746047169",
+        "in_reply_to_user_id": "1691242509815754754",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131349376664772896",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LastTrouvaille 看起来好美味呀。我家附近的鸡饭都是那种小店 一看就是用的冷冻鸡我不敢吃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T‖日常垢",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "光芒乘着风，如果可以到达，就将飞向你的明天",
+        "most_recent_tweet_id": "2131757287488541007",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5273,
+          "following_count": 1519,
+          "like_count": 59053,
+          "listed_count": 13,
+          "media_count": 1141,
+          "tweet_count": 10076
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-04T13:18:07.000Z",
+        "description": "06/女大/坐标广东/碎碎念和擦边照/性幻想\n欢迎过门槛和我互动～（支持验证滴！！\n大部分时候正能量 偶尔有负能量（很抱歉\n没回私信就是被吞啦 多发几次",
+        "id": "1720792484589297664",
+        "is_identity_verified": false,
+        "location": "🚪188/299/520/1314 欢迎来问",
+        "most_recent_tweet_id": "2131735737746047169",
+        "name": "兔宝",
+        "pinned_tweet_id": "2131049351753687307",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720792484589297664/1795975916",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127103145029644288/sj6Umcj5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5861,
+          "following_count": 402,
+          "like_count": 10911,
+          "listed_count": 14,
+          "media_count": 183,
+          "tweet_count": 1518
+        },
+        "url": "",
+        "username": "kitty06118",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130582736297701376"
+      ]
+    },
+    "author_id": "1691242509815754754",
+    "conversation_id": "2130582743641932261",
+    "created_at": "2026-12-09T08:38:05.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T09:38:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130582743641932261"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/rbhxfzexVu",
+          "end": 134,
+          "expanded_url": "https://x.com/LastTrouvaille/status/2130582743641932261/photo/1",
+          "media_key": "3_2130582736297701376",
+          "start": 111,
+          "url": "https://t.co/rbhxfzexVu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130582743641932261",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130582736297701376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "不懂洗热水澡的人有难了\n在低温中被冻了一天\n进到澡间后打开水阀让热水淋到身上\n虽然开始可能会被烫到\n但随着不断的滋润身体逐渐回暖\n紧接着就被浓郁的蒸汽所裹挟\n仿佛劳累后扑倒在某人温暖的怀抱中\n一瞬间感受到了人生的真谛♨️ https://t.co/rbhxfzexVu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 530,
+        "media_key": "3_2130582736297701376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFZtdmasAA5nHn.jpg",
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130582736297701376"
+          ]
+        },
+        "author_id": "1691242509815754754",
+        "conversation_id": "2130582743641932261",
+        "created_at": "2026-12-09T08:38:05.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T09:38:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130582743641932261"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rbhxfzexVu",
+              "end": 134,
+              "expanded_url": "https://x.com/LastTrouvaille/status/2130582743641932261/photo/1",
+              "media_key": "3_2130582736297701376",
+              "start": 111,
+              "url": "https://t.co/rbhxfzexVu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130582743641932261",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130582736297701376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不懂洗热水澡的人有难了\n在低温中被冻了一天\n进到澡间后打开水阀让热水淋到身上\n虽然开始可能会被烫到\n但随着不断的滋润身体逐渐回暖\n紧接着就被浓郁的蒸汽所裹挟\n仿佛劳累后扑倒在某人温暖的怀抱中\n一瞬间感受到了人生的真谛♨️ https://t.co/rbhxfzexVu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n看到这里真的很感谢！🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2130582743641932261",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5250,
+          "following_count": 2581,
+          "like_count": 58894,
+          "listed_count": 13,
+          "media_count": 1140,
+          "tweet_count": 10068
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

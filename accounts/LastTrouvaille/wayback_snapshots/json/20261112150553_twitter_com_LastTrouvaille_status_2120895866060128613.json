@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1691242509815754754",
+    "conversation_id": "2120894833669857393",
+    "created_at": "2026-11-12T15:05:53.000Z",
+    "display_text_range": [
+      7,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T16:05:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120895866060128613"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2094379790358974464",
+          "start": 0,
+          "username": "0mzf4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120895866060128613",
+    "in_reply_to_user_id": "2094379790358974464",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120894833669857393",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@0mzf4 やまちゃんお誕生日おめでとう！！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2798,
+        "media_key": "3_2120894823427383296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7umtxaoAANc7M.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1691242509815754754",
+        "conversation_id": "2120894833669857393",
+        "created_at": "2026-11-12T15:05:53.000Z",
+        "display_text_range": [
+          7,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:05:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120895866060128613"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2094379790358974464",
+              "start": 0,
+              "username": "0mzf4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120895866060128613",
+        "in_reply_to_user_id": "2094379790358974464",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120894833669857393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@0mzf4 やまちゃんお誕生日おめでとう！！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120894823427383296"
+          ]
+        },
+        "author_id": "2094379790358974464",
+        "conversation_id": "2120894833669857393",
+        "created_at": "2026-11-12T15:01:47.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:01:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120894833669857393"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/M8Joeqoo4t",
+              "end": 39,
+              "expanded_url": "https://x.com/0mzf4/status/2120894833669857393/photo/1",
+              "media_key": "3_2120894823427383296",
+              "start": 16,
+              "url": "https://t.co/M8Joeqoo4t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120894833669857393",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120894823427383296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "皆祝福しろ！！「してください」 https://t.co/M8Joeqoo4t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-15T00:17:03.000Z",
+        "description": "「故其华表，则镐镐铄铄，赫奕章灼，若日月之丽天也」\n这里是Cream Cheese，叫CC就好‖INFP-T🦋‖天秤‖轻抑‖双‖性格奇怪（？）但是富有爱心（点头）聊天的话不用担心踩雷‖中粤英日👌🏻‖日常垢\n-------------\n谢谢您看到这里🙂‍↕\n光芒乘着风，如果可以到达，就将飞向你的明天~*.+゜",
+        "id": "1691242509815754754",
+        "is_identity_verified": false,
+        "location": "禁阁·星光沙漠·玫瑰园·纪念馆",
+        "most_recent_tweet_id": "2120895866060128613",
+        "name": "𝓒𝓻𝓮𝓪𝓶 𝓒𝓱𝓮𝓮𝓼𝓮",
+        "pinned_tweet_id": "1873030514250268931",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1691242509815754754/1785927228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1907370739667525632/QTk-kksd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5091,
+          "following_count": 2755,
+          "like_count": 58244,
+          "listed_count": 12,
+          "media_count": 1125,
+          "tweet_count": 9980
+        },
+        "url": "",
+        "username": "LastTrouvaille",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T11:02:02.000Z",
+        "description": "人生の為に現在CLANNAD視聴中\n19話視聴中",
+        "id": "2094379790358974464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120894833669857393",
+        "name": "やまちゃん",
+        "pinned_tweet_id": "2114678731189223658",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094379790358974464/1788359017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120123538405470208/QVoqqKpm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 96,
+          "following_count": 71,
+          "like_count": 2449,
+          "listed_count": 2,
+          "media_count": 76,
+          "tweet_count": 1196
+        },
+        "url": "",
+        "username": "0mzf4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
